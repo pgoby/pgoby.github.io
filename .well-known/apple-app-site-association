@@ -1,0 +1,15 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["9XHY97MHPH.com.pgoby.brainpeach"],
+        "components": [
+          { "/": "/league/join", "comment": "Private league and team tournament join links" },
+          { "/": "/league/join/*" },
+          { "/": "/friend/add", "comment": "Add friend by username" },
+          { "/": "/friend/add/*" }
+        ]
+      }
+    ]
+  }
+}

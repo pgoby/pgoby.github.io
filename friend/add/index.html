@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BrainPeach</title>
+<meta name="apple-itunes-app" content="app-id=6827756159">
+<style>
+  :root { --bg: #F7F3EC; --ink: #2B2420; --btn: #3E5E4B; --on: #FFFFFF; --muted: #6B625C; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #141815; --ink: #F7F3EC; --btn: #F4A582; --on: #141815; --muted: #B9B1A9; } }
+  body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+         background: var(--bg); color: var(--ink); font: 17px/1.5 -apple-system, system-ui, sans-serif; }
+  main { max-width: 420px; padding: 32px 16px; text-align: center; }
+  h1 { font-size: 26px; margin: 0 0 8px; }
+  p { color: var(--muted); margin: 0 0 20px; }
+  .code { font: 600 28px/1 ui-monospace, monospace; letter-spacing: 4px; margin: 0 0 24px; color: var(--ink); }
+  a.btn { display: block; padding: 14px 20px; border-radius: 14px; background: var(--btn); color: var(--on);
+          text-decoration: none; font-weight: 600; margin: 0 0 12px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>BrainPeach</h1>
+  <p id="msg">Bu bağlantı BrainPeach uygulamasında açılır. / This link opens in the BrainPeach app.</p>
+  <div class="code" id="code"></div>
+  <a class="btn" id="open" href="#">Uygulamada aç · Open in app</a>
+  <a class="btn" href="https://apps.apple.com/app/id6827756159">App Store</a>
+</main>
+<script>
+  // Same path and query on the app scheme, for devices where the universal link did not open the app.
+  var path = location.pathname.replace(/\/+$/, '');
+  var q = new URLSearchParams(location.search);
+  var code = q.get('code') || q.get('u') || '';
+  document.getElementById('code').textContent = code;
+  document.getElementById('open').href = 'zihinantrenmani://' + path.replace(/^\//, '') + location.search;
+</script>
+</body>
+</html>
