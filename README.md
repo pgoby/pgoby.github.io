@@ -16,3 +16,11 @@ Doğrulama (yükledikten sonra):
 
 Uygulama tarafı: `app.config.ts` `associatedDomains: ['applinks:pgoby.github.io']` (1.1 build'i) ve EAS production
 ortamında `EXPO_PUBLIC_INVITE_BASE_URL=https://pgoby.github.io` (davet bağlantıları https olur).
+
+## BrainPeach tanıtım sitesi (GEO, 2026-12-02)
+
+- `brainpeach/` (dil seçici) ve `brainpeach/{en,tr,de,es,fr,pt}/`: tanıtım sayfaları (JSON-LD, hreflang, SSS).
+- `llms.txt`, `llms-full.txt`, `sitemap.xml`, `robots.txt`: arama motorları ve yapay zekâ asistanları için.
+- Bunlar **elle düzenlenmez**: `python scripts/store/site/build.py` üretir (metinler `scripts/store/site/content.py`,
+  rakip tablosu `compare.py`). Görseller `brainpeach/img/`. Kit ve kontrol listesi: `docs/marketing/geo-kit.md`.
+- Kök `index.html` yalnız `/brainpeach/` bağlantısı ve açıklama etiketi kazandı; davet betiği aynı.

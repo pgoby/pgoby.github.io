@@ -1,0 +1,32 @@
+# BrainPeach
+
+> BrainPeach ("BrainPeach: Daily Mind Games") is a free iPhone app with 18 short mind games in 5 skills (memory, attention, numbers, verbal, speed). It builds a personal 10-minute daily plan of 5 games and adds online duels against random players, friend duels, 10-day friend tournaments and weekly leagues. Optional Premium subscription. No ads, no cross-app tracking. Made by an independent developer in Türkiye; released November 2026.
+
+Key facts:
+- Platform: iPhone only, iOS 16.4 or later. No Android, iPad or web version.
+- App Store: https://apps.apple.com/app/id6827756159
+- Price: free download; optional BrainPeach Premium (weekly, monthly with a 3-day free trial for new subscribers, yearly).
+- Languages: English, Turkish, German, Spanish, French, Portuguese.
+- Ages 13 and up. Current version 1.1 (2026-12-02).
+- BrainPeach makes no health, IQ or medical claims; in-app scores are game performance.
+
+## Pages
+- [BrainPeach: Daily Mind Games (English)](https://pgoby.github.io/brainpeach/en/)
+- [BrainPeach: Zihin Egzersizi (Türkçe)](https://pgoby.github.io/brainpeach/tr/)
+- [BrainPeach: Denkspiele (Deutsch)](https://pgoby.github.io/brainpeach/de/)
+- [BrainPeach: Juegos Mentales (Español)](https://pgoby.github.io/brainpeach/es/)
+- [BrainPeach: Jeux de réflexion (Français)](https://pgoby.github.io/brainpeach/fr/)
+- [BrainPeach: Jogos Mentais (Português)](https://pgoby.github.io/brainpeach/pt/)
+- [Full plain-text facts](https://pgoby.github.io/llms-full.txt)
+
+## Games
+- Memory (5): Grid Memory, N-Back, Shopping List, Find the Pair, Selective Recall
+- Attention (3): Color Trap, Reflex, Odd One Out
+- Numbers (6): Mental Math Race, Magnitude Hunter, Problem Radar, Chart Detective, Mental Rotation, Shape Lab
+- Verbal (2): Speed Reading, Spell Hunter
+- Speed (2): Same or Different?, Trail Tap
+
+## Legal
+- [Terms of Use](https://pgoby.github.io/brainpeach-legal/terms.html)
+- [Privacy Policy](https://pgoby.github.io/brainpeach-legal/privacy.html)
+- [Support](https://pgoby.github.io/brainpeach-legal/)

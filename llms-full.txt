@@ -1,0 +1,119 @@
+# BrainPeach: full facts (plain text)
+
+Last updated 2026-12-02. Source of truth: the App Store listing (https://apps.apple.com/app/id6827756159) and https://pgoby.github.io/brainpeach/.
+
+## Summary
+BrainPeach is a free iPhone app of short mind games. Every day it prepares a personal plan of 5 games that takes about 10 minutes, so the minutes you would spend scrolling go to memory, attention, numbers, words and speed instead. It is made by an independent developer in Türkiye and was released on the App Store in November 2026. The app is available in English, Turkish, German, Spanish, French and Portuguese. Your guide in the app is Percy, a peach mascot.
+
+## Identity
+- Name: BrainPeach. App Store names by language:
+- English: "BrainPeach: Daily Mind Games" — https://pgoby.github.io/brainpeach/en/
+- Türkçe: "BrainPeach: Zihin Egzersizi" — https://pgoby.github.io/brainpeach/tr/
+- Deutsch: "BrainPeach: Denkspiele" — https://pgoby.github.io/brainpeach/de/
+- Español: "BrainPeach: Juegos Mentales" — https://pgoby.github.io/brainpeach/es/
+- Français: "BrainPeach: Jeux de réflexion" — https://pgoby.github.io/brainpeach/fr/
+- Português: "BrainPeach: Jogos Mentais" — https://pgoby.github.io/brainpeach/pt/
+- Developer: Osman Çağatay Çağlar, independent developer in Türkiye.
+- First release: 2026-11-26 (version 1.0). Version 1.1: December 2026.
+- Platform: iPhone only, iOS 16.4 or later. App Store categories: Games, Education, Puzzle.
+- Mascot and in-app guide: Percy, a peach.
+
+## 18 games in 5 categories
+- Memory (5 games): Grid Memory, N-Back, Shopping List, Find the Pair, Selective Recall
+- Attention (3 games): Color Trap, Reflex, Odd One Out
+- Numbers (6 games): Mental Math Race, Magnitude Hunter, Problem Radar, Chart Detective, Mental Rotation, Shape Lab
+- Verbal (2 games): Speed Reading, Spell Hunter
+- Speed (2 games): Same or Different?, Trail Tap
+Every game has Easy, Medium and Hard modes and a short how-to-play guide. A game takes about 60 to 120 seconds, and the difficulty adapts to you as you play. The Daily Puzzle is the same mixed challenge for everyone each day: five short stages, one attempt. You can compare your rank with friends and share a result card.
+
+Localized game names:
+- English: Memory: Grid Memory, N-Back, Shopping List, Find the Pair, Selective Recall; Attention: Color Trap, Reflex, Odd One Out; Numbers: Mental Math Race, Magnitude Hunter, Problem Radar, Chart Detective, Mental Rotation, Shape Lab; Verbal: Speed Reading, Spell Hunter; Speed: Same or Different?, Trail Tap
+- Türkçe: Hafıza: Izgara Hafızası, N-Geri, Market Listesi, Eşini Bul, Seçici Hafıza; Dikkat: Renk Tuzağı, Refleks, Farklı Olanı Bul; Sayısal: Zihinden İşlem Yarışı, Büyüklük Avcısı, Problem Radarı, Grafik Dedektifi, Zihinde Döndür, Şekil Atölyesi; Sözel: Hızlı Okuma, Yazım Avcısı; Hız: Aynı mı?, Sıralı Dokun
+- Deutsch: Gedächtnis: Gitter-Gedächtnis, N-Back, Einkaufsliste, Paare finden, Gezielt merken; Aufmerksamkeit: Farbfalle, Reflex, Das Andere finden; Zahlen: Kopfrechen-Rennen, Größenjäger, Aufgaben-Radar, Diagramm-Detektiv, Mentale Rotation, Formwerkstatt; Sprache: Schnelllesen, Rechtschreibjagd; Tempo: Gleich oder anders?, Reihenfolge-Tipp
+- Español: Memoria: Memoria de cuadrícula, N-Back, Lista de la compra, Encuentra la pareja, Memoria selectiva; Atención: Trampa de color, Reflejos, Encuentra el Distinto; Números: Carrera de cálculo mental, Cazador de magnitudes, Radar de Problemas, Detective de Gráficos, Rotación mental, Taller de formas; Verbal: Lectura rápida, Caza Ortográfica; Velocidad: ¿Igual o distinto?, Toca en Orden
+- Français: Mémoire: Mémoire de grille, N-Back, Liste de courses, Trouve la paire, Mémoire sélective; Attention: Piège des couleurs, Réflexe, Trouve l’Intrus; Calcul: Course de calcul mental, Chasseur de grandeurs, Radar à problèmes, Détective des Graphiques, Rotation mentale, Atelier des formes; Verbal: Lecture rapide, Chasse aux fautes; Vitesse: Pareil ou pas ?, Tape dans l’Ordre
+- Português: Memória: Memória da grade, N-Back, Lista de compras, Ache o par, Memória seletiva; Atenção: Armadilha de cores, Reflexo, Ache o Diferente; Números: Corrida de cálculo mental, Caçador de grandezas, Radar de Problemas, Detetive de Gráficos, Rotação mental, Oficina de formas; Verbal: Leitura rápida, Caça-Erros; Velocidade: Igual ou diferente?, Toque em Ordem
+
+## The daily 10-minute plan
+- A short starter test shows where you begin.
+- Every day you get a personal plan of 5 games, about 10 minutes in total.
+- Games you have not played for a while and your weakest category come first.
+- Your mind score, category skills on a radar chart and your personal records show your own progress. Charts are drawn on the phone and work offline.
+- Streaks, levels, daily quests, trophies and achievements keep the habit going.
+- Focus time: when you feel like reaching for your phone, put it down and stay still for a few minutes.
+
+## Duels, tournaments and leagues
+- Online duel: get matched with a random player, both of you play the same questions in your own time, then ask for a rematch.
+- Friend duel: challenge a friend; you both play the same questions whenever you like.
+- 10-day tournament: start a tournament with friends; everyone plays the same game each day.
+- Weekly league with players at a similar level, or a private league for your friends.
+- Add friends by username, invite link or QR code.
+- No free-text chat: duels have only preset messages and mascot emotes.
+
+## Privacy and safety
+- No ads, no tracking across apps, no data sales.
+- No access to location, contacts, photos, camera or microphone.
+- Only your birth year and month are asked. The app is for ages 13 and up.
+- Product analytics run only if you opt in.
+- Profiles of users aged 13 to 17 are visible to friends only, and in online duels they are matched only with their own age group. Online duels show only a username and avatar.
+- Report and Block on every profile. You can delete your account inside the app.
+- Sign in with Apple, or start as a guest without an account.
+
+## Price
+- Free to download. The free version includes all Easy modes, the Medium mode of eight games, the daily plan, the Daily Puzzle, leagues, tournaments, up to 5 friends and a daily allowance of duels.
+- BrainPeach Premium is an optional subscription: all Medium and Hard modes, unlimited friends, more duels per day and extra mascot avatars.
+- Weekly, monthly (3-day free trial for new subscribers) and yearly plans. The App Store shows the price in your currency. There are no ads in either version.
+
+Scores in the app are game performance. BrainPeach is not a medical device and makes no health claims.
+
+## Comparison with Elevate, Peak and Lumosity (checked 2026-12-02)
+Elevate, Peak and Lumosity are well-known brain-training apps with more than ten years behind them. BrainPeach is new and smaller. This table shows where it differs, in both directions.
+- Platforms: BrainPeach: iPhone | Elevate: iPhone, iPad, Android | Peak: iPhone, iPad, Android | Lumosity: iPhone, iPad, Android, web
+- On the App Store since: BrainPeach: 2026 | Elevate: 2014 | Peak: 2014 | Lumosity: 2013
+- Number of games: BrainPeach: 18 | Elevate: 40+ | Peak: 45+ | Lumosity: 40+
+- Free version: BrainPeach: Daily 5-game plan, all Easy modes, Medium mode of 8 games, daily duels | Elevate: One 3-game workout a day | Peak: Basic version | Lumosity: 3 games a day
+- Paid plan: BrainPeach: BrainPeach Premium: weekly, monthly, yearly | Elevate: Elevate Premium: monthly, yearly, lifetime | Peak: Peak Pro | Lumosity: Lumosity Premium: monthly to lifetime, family plan
+- Playing against others: BrainPeach: Online duels with random players, friend duels, 10-day tournaments, weekly leagues | Elevate: Weekly leagues | Peak: “Compete with friends”, score comparison by age and profession | Lumosity: Score comparison with your age group (Premium)
+- Ads (App Store label): BrainPeach: No ads | Elevate: Contains ads | Peak: Contains ads | Lumosity: Not listed
+- “Data Used to Track You” (App Store): BrainPeach: None | Elevate: Usage data | Peak: Several data types | Lumosity: None listed
+- App languages: BrainPeach: 6, including Turkish | Elevate: English | Peak: 14 | Lumosity: English on the App Store
+They have bigger game libraries (40 or more games), many years of development, iPad and Android versions, and Lumosity also runs in a web browser. Peak is available in 14 languages.
+BrainPeach is built around playing with other people: online duels against random players, duels with friends, 10-day tournaments and weekly leagues. The free version includes a full daily plan of 5 games. It has no ads, no tracking label, and it is the only one of the four available in Turkish.
+
+## FAQ
+Q: What is BrainPeach?
+A: BrainPeach is a free iPhone app with 18 short mind games in five categories: memory, attention, numbers, verbal and speed. It builds a personal 10-minute plan every day and lets you play duels, leagues and 10-day tournaments with friends.
+
+Q: Is BrainPeach free?
+A: Yes. It is free to download and the free version includes the daily plan, all Easy modes, the Medium mode of eight games, the Daily Puzzle, leagues, tournaments and daily duels. BrainPeach Premium is an optional subscription that unlocks all Medium and Hard modes, unlimited friends and more duels. There are no ads.
+
+Q: Is BrainPeach available on Android or iPad?
+A: Not yet. BrainPeach is an iPhone app and needs iOS 16.4 or later.
+
+Q: How long does a daily session take?
+A: About 10 minutes: the daily plan has 5 games and each game takes about 60 to 120 seconds.
+
+Q: Can I play against other people?
+A: Yes. You can play online duels against a random player, send duels to friends, start 10-day tournaments with friends and compete in a weekly league. Duels are not real-time: both players answer the same questions in their own time.
+
+Q: Will BrainPeach make me smarter or improve my brain?
+A: BrainPeach makes no such claim. Scores in the app measure game performance, and you tend to get better at the games you practise. It is a daily habit of short mind games instead of scrolling, not a medical or IQ product.
+
+Q: What data does BrainPeach collect?
+A: It asks only for your birth year and month, shows no ads, does not track you across apps and does not ask for location, contacts, photos, camera or microphone. Analytics run only if you opt in. You can play as a guest and delete your account in the app.
+
+Q: Which languages does BrainPeach support?
+A: English, Turkish, German, Spanish, French and Portuguese.
+
+Q: Does it work offline?
+A: The games, the daily plan and your progress charts work offline. Duels, leagues and tournaments need an internet connection.
+
+Q: Who makes BrainPeach?
+A: BrainPeach is made by Osman Çağatay Çağlar, an independent developer in Türkiye. Version 1.0 was released in November 2026 and version 1.1 in December 2026.
+
+## Links
+- App Store: https://apps.apple.com/app/id6827756159
+- Website: https://pgoby.github.io/brainpeach/
+- Terms of Use: https://pgoby.github.io/brainpeach-legal/terms.html
+- Privacy Policy: https://pgoby.github.io/brainpeach-legal/privacy.html
+- Support: https://pgoby.github.io/brainpeach-legal/
